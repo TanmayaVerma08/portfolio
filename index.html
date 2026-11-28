@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tanmaya Verma — First-Year CSE Student & Aspiring AI/ML Engineer at Newton School of Technology, ADYPU. Open to internships." />
+  <meta name="keywords" content="Tanmaya Verma, AI Engineer, Python, CSE, Machine Learning, ADYPU, Newton School of Technology" />
+  <meta name="theme-color" content="#070913" />
+  <title>Tanmaya Verma | CSE Student & Aspiring AI/ML Engineer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+
+  <!-- Three.js CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+  <!-- 3D WebGL Background Canvas -->
+  <div id="webgl-container">
+    <canvas id="bg-canvas"></canvas>
+  </div>
+
+  <!-- Ambient Cyber Lighting & Grid -->
+  <div class="ambient-glow-1"></div>
+  <div class="ambient-glow-2"></div>
+  <div class="grid-overlay"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand">
+        <div class="brand-symbol">T</div>
+        <span>TANMAYA<span class="brand-dot">.</span>DEV</span>
+      </a>
+
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contributions" class="nav-link">S&amp;AI PRs</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">Connect</a>
+        <button class="mobile-toggle" id="mobile-menu-toggle" aria-label="Toggle navigation menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="app-container">
+
+    <!-- HERO SECTION -->
+    <section id="hero">
+      <div class="hero-layout">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span id="hero-status">Open to Internships &amp; Innovative Projects</span>
+          </div>
+
+          <h1 class="hero-heading">
+            Learning Today. <span class="gradient-text">Engineering Intelligence</span> Tomorrow.
+          </h1>
+
+          <p class="hero-tagline">
+            First-Year CSE student at Newton School of Technology mastering Python, algorithms, and AI/ML fundamentals — building the foundation for tomorrow's machine learning engineering.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#skills" class="btn btn-outline">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+              <span>My Skills</span>
+            </a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+          </div>
+
+          <div class="hero-stats" id="hero-stats-grid"></div>
+        </div>
+
+        <!-- Right: 3D Interactive Holographic Core -->
+        <div class="hero-3d-showcase" id="hero-3d-interactive-zone" title="Click to pulse or drag to tilt!">
+          <div class="hero-hud-badge">
+            <span class="hud-pulse"></span>
+            <span>INTERACTIVE 3D HOLOGRAPHIC CORE &bull; MOUSE REACTIVE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+      <div class="section-header">
+        <div class="section-tag">01 // Who I Am &amp; How I Learn</div>
+        <h2 class="section-title">Curious, Hands-On &amp; Problem-Driven</h2>
+        <p class="section-subtitle">
+          Understanding computer science from first principles — from fundamentals to real-world AI applications.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="about-bio-text" id="about-bio-text"></div>
+
+          <div class="about-features">
+            <div class="feature-box glass-panel">
+              <div class="feature-icon-wrapper">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h4>Python &amp; Algorithms</h4>
+                <p>Arrays, recursion, problem-solving logic and clean Pythonic code for real-world challenges.</p>
+              </div>
+            </div>
+
+            <div class="feature-box glass-panel">
+              <div class="feature-icon-wrapper">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2a10 10 0 1 0 10 10H12V2z"></path>
+                  <path d="M12 12L2.5 7.5"></path>
+                  <path d="M12 12v10"></path>
+                </svg>
+              </div>
+              <div>
+                <h4>Aspiring AI/ML Engineer</h4>
+                <p>Building mathematical and algorithmic intuition for machine learning and neural networks.</p>
+              </div>
+            </div>
+
+            <div class="feature-box glass-panel">
+              <div class="feature-icon-wrapper">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                </svg>
+              </div>
+              <div>
+                <h4>Web Development</h4>
+                <p>HTML, CSS &amp; JavaScript — building clean, responsive, and interactive web experiences.</p>
+              </div>
+            </div>
+
+            <div class="feature-box glass-panel">
+              <div class="feature-icon-wrapper">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+              </div>
+              <div>
+                <h4>Multi-Language Learner</h4>
+                <p>Proficient in Python, C, C++ &amp; Java — building strong multi-paradigm programming foundations.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Interactive Terminal -->
+        <div class="about-right">
+          <div class="terminal-window" id="about-terminal">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="terminal-title">tanmaya@nst-adypu: ~ (zsh)</div>
+              <div>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" y1="19" x2="20" y2="19"></line>
+                </svg>
+              </div>
+            </div>
+
+            <div class="terminal-output" id="terminal-output">
+              <div class="terminal-line">
+                <span class="prompt">visitor@tanmaya-box:~$</span>
+                <span class="cmd-text">whoami</span>
+              </div>
+              <div class="terminal-response">
+Tanmaya Verma // 1st Year CSE Student &amp; Aspiring AI/ML Engineer
+Type <span class="cyan">'help'</span>, <span class="cyan">'skills'</span>, <span class="cyan">'goals'</span>, or <span class="cyan">'contact'</span> to explore my journey.
+              </div>
+            </div>
+
+            <div class="terminal-input-row">
+              <span class="prompt">visitor@tanmaya-box:~$</span>
+              <input type="text" id="terminal-input" class="terminal-input" placeholder="type 'help', 'skills', 'goals', 'contact'..." autocomplete="off" spellcheck="false" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom: Traits Grid -->
+        <div class="about-traits-section">
+          <div class="traits-section-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+            <span>Core Mindset &amp; Approach</span>
+          </div>
+          <div class="traits-grid" id="about-traits-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills">
+      <div class="section-header">
+        <div class="section-tag">02 // Foundations &amp; Toolkit</div>
+        <h2 class="section-title">Technical Skills &amp; Arsenal</h2>
+        <p class="section-subtitle">
+          A transparent look at mastered fundamentals, daily dev tools, and my active learning roadmap.
+        </p>
+      </div>
+      <div class="skills-tabs" id="skills-tabs"></div>
+      <div id="skills-category-container"></div>
+    </section>
+
+    <!-- S&AI OPEN-SOURCE CONTRIBUTIONS SECTION -->
+    <section id="contributions">
+      <div class="section-header">
+        <div class="section-tag">03 // S&amp;AI Open-Source Contributions</div>
+        <h2 class="section-title">S-AI-Projects/c Pull Requests</h2>
+        <p class="section-subtitle">
+          10 verified pull requests (<a href="https://github.com/S-AI-Projects/c" target="_blank" rel="noopener noreferrer" class="cyan">github.com/S-AI-Projects/c</a>) authored by <a href="https://github.com/TanmayaVerma08" target="_blank" rel="noopener noreferrer" class="cyan">@TanmayaVerma08</a> covering C reference refactoring, complexity analysis, mutant testing, and isolated CI verification.
+        </p>
+      </div>
+      <div class="contributions-grid" id="contributions-grid"></div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+      <div class="section-header">
+        <div class="section-tag">04 // Featured Work &amp; Case Studies</div>
+        <h2 class="section-title">Projects &amp; Builds</h2>
+        <p class="section-subtitle">
+          Original engineering projects with problem statements, solution architecture, tech stacks, and live repositories.
+        </p>
+      </div>
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <!-- EXPERIENCE / EDUCATION SECTION -->
+    <section id="experience">
+      <div class="section-header">
+        <div class="section-tag">05 // Education &amp; Achievements</div>
+        <h2 class="section-title">Academic Background &amp; Verified Milestones</h2>
+        <p class="section-subtitle">
+          B.Tech CSE coursework at Newton School of Technology (ADYPU) alongside verified open-source and engineering achievements.
+        </p>
+      </div>
+      <div class="experience-timeline" id="experience-timeline"></div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+      <div class="section-header">
+        <div class="section-tag">06 // Connect &amp; Collaborate</div>
+        <h2 class="section-title">Let's Connect &amp; Build Together</h2>
+        <p class="section-subtitle">
+          Open to internships, mentorship, technical discussions, and open-source collaboration.
+        </p>
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-info-card glass-panel">
+          <h3 class="contact-info-title">Direct Connection</h3>
+          <p class="contact-info-desc">
+            Always excited to discuss AI, machine learning, algorithms, and interesting engineering challenges.
+          </p>
+
+          <div class="contact-details-list">
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-item-label">Academic Email</div>
+                <div class="contact-item-value email-display">e26b07f0886@adypu.edu.in</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-item-label">Location</div>
+                <div class="contact-item-value">India &middot; Open to Remote Collaboration</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-item-label">University</div>
+                <div class="contact-item-value">Newton School of Technology, ADYPU</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1rem;">
+            <button id="copy-email-btn" class="btn btn-outline btn-sm">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span>Copy Email</span>
+            </button>
+            <a href="https://github.com/TanmayaVerma08" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub</a>
+            <a href="https://www.linkedin.com/in/tanmaya-verma-55a87842a" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">LinkedIn</a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form glass-panel" id="contact-form">
+          <div class="form-group">
+            <label class="form-label">Your Name</label>
+            <input type="text" name="name" class="form-control" placeholder="e.g. Priya Sharma" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email Address</label>
+            <input type="email" name="email" class="form-control" placeholder="priya@company.com" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Message / Opportunity</label>
+            <textarea name="message" class="form-control" placeholder="Tell me about the internship, project, or opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="margin-top:0.5rem;">
+            <span>Send Message</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="brand-symbol" style="width:32px;height:32px;font-size:0.85rem;">T</div>
+        <span>TANMAYA<span class="brand-dot">.</span>DEV</span>
+      </div>
+      <p class="footer-copy">&copy; 2026 Tanmaya Verma. Built with passion &amp; curiosity.</p>
+      <div class="footer-links">
+        <a href="https://github.com/TanmayaVerma08" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/tanmaya-verma-55a87842a" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:e26b07f0886@adypu.edu.in">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/data.js"></script>
+  <script src="js/three-bg.js"></script>
+  <script src="js/terminal.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
