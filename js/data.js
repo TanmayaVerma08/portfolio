@@ -91,7 +91,7 @@ const PORTFOLIO_DATA = {
           desc: "DOM architecture, Three.js WebGL scenes, interactive terminal, and data-driven single-page apps.",
           proofs: [
             { label: "perplexity-explorer", url: "https://github.com/TanmayaVerma08/perplexity-explorer" },
-            { label: "Portfolio Source", url: "https://tanmaya-verma-portfolio.vercel.app" }
+            { label: "Portfolio Source", url: "https://github.com/TanmayaVerma08/portfolio" }
           ]
         }
       ]
@@ -270,7 +270,7 @@ const PORTFOLIO_DATA = {
       architecture: "Static SPA powered by modular vanilla JS (data-driven DOM hydration), Three.js WebGL particle field + interactive 3D core, and an embedded zsh-style command terminal.",
       role: "Sole author — architected UI, 3D WebGL scenes, terminal emulator, and Vercel production deployment.",
       tags: ["HTML5", "CSS3", "JavaScript", "Three.js", "Vercel"],
-      github: "https://github.com/TanmayaVerma08",
+      github: "https://github.com/TanmayaVerma08/portfolio",
       demo: "https://tanmaya-verma-portfolio.vercel.app"
     }
   ],
