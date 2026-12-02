@@ -295,6 +295,24 @@ const PORTFOLIO_DATA = {
       proofUrl: "https://github.com/S-AI-Projects/c/pulls?q=is%3Apr+author%3ATanmayaVerma08"
     },
     {
+      period: "OCTOBER 24–25, 2026 · CERTIFICATE OF ACHIEVEMENT",
+      title: "Hacktoberfest 26 — MLH + DEV & NST ADYPU",
+      org: "Major League Hacking (MLH), DEV & Newton School of Technology (NST SDC)",
+      desc: "Awarded Certificate of Achievement as a Participant in Hacktoberfest 26 hosted at Newton School of Technology, ADYPU, alongside verified open-source PR #2 in anshumanholkar/Hacktober-fest1.",
+      tags: ["Hacktoberfest 26", "MLH + DEV", "Open Source", "PR #2"],
+      proofLabel: "View Hacktoberfest Certificate",
+      proofUrl: "https://drive.google.com/file/d/1jfJphZkGI2fESNix2P7YTfBo2YRyVlSt/view?usp=sharing"
+    },
+    {
+      period: "2026 · CERTIFICATE OF PARTICIPATION",
+      title: "VESTRA: The Last Market — Financial Trading Simulation",
+      org: "Shark Sphere — Entrepreneurship Cell, Newton School of Technology, Pune",
+      desc: "Represented Team TRADE_WIZARDS in VESTRA: The Last Market, demonstrating sharp decision-making, strategic market analysis, and teamwork in a live trading simulation (ID: VST-2080-5A016_m1).",
+      tags: ["Team TRADE_WIZARDS", "Market Analysis", "Decision-Making", "Shark Sphere"],
+      proofLabel: "View VESTRA Certificate",
+      proofUrl: "https://drive.google.com/file/d/1ef3RER2HvvN2GrhO37I7DtcLrMImn31o/view?usp=drive_link"
+    },
+    {
       period: "OCTOBER 2026 · VERIFIED ACHIEVEMENT",
       title: "Open-Source Pull Request — Hacktoberfest Track",
       org: "anshumanholkar/Hacktober-fest1",

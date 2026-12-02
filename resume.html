@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tanmaya Verma — Prompt Engineer Resume</title>
+  <meta name="description" content="Resume of Tanmaya Verma — Prompt Engineer & 1st Year B.Tech CSE Student at Newton School of Technology, ADYPU. GitHub: @TanmayaVerma08." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-screen: #0b0f19;
+      --paper: #ffffff;
+      --ink: #111827;
+      --ink-secondary: #374151;
+      --ink-muted: #4b5563;
+      --accent: #0f4c81;
+      --border: #d1d5db;
+      --tag-bg: #f3f4f6;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg-screen);
+      color: var(--ink);
+      line-height: 1.32;
+      -webkit-font-smoothing: antialiased;
+      padding: 0 16px 40px;
+    }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 18px auto 16px;
+      padding: 10px 16px;
+      background: rgba(17, 24, 39, 0.92);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      color: #f9fafb;
+    }
+
+    .toolbar-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.875rem;
+      color: #d1d5db;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .tb-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 7px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.08);
+      color: #f9fafb;
+      transition: background 0.15s ease;
+    }
+
+    .tb-btn:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .tb-btn-primary {
+      background: #0ea5e9;
+      border-color: #0ea5e9;
+      color: #07101d;
+    }
+
+    .tb-btn-primary:hover {
+      background: #38bdf8;
+    }
+
+    .page {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--paper);
+      padding: 24px 32px;
+      border-radius: 6px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    /* Resume Header */
+    .resume-header {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 6px;
+      margin-bottom: 7px;
+    }
+
+    .name-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    h1 {
+      font-size: 1.52rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .role-badge {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .contact-bar {
+      margin-top: 4px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 9px;
+      font-size: 0.755rem;
+      color: var(--ink-secondary);
+    }
+
+    .contact-bar a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-bar a:hover {
+      text-decoration: underline;
+    }
+
+    .summary {
+      font-size: 0.775rem;
+      color: var(--ink-secondary);
+      margin-bottom: 8px;
+    }
+
+    /* Sections */
+    .section {
+      margin-bottom: 8px;
+    }
+
+    .section:last-child {
+      margin-bottom: 0;
+    }
+
+    .section-title {
+      font-size: 0.77rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 2px;
+      margin-bottom: 4px;
+    }
+
+    .entry {
+      margin-bottom: 5px;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: nowrap;
+    }
+
+    .entry-title {
+      font-size: 0.825rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .entry-title a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.74rem;
+    }
+
+    .entry-title a:hover {
+      text-decoration: underline;
+    }
+
+    .entry-meta {
+      font-size: 0.74rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .entry-sub {
+      font-size: 0.76rem;
+      color: var(--ink-secondary);
+      font-weight: 500;
+      margin-bottom: 1px;
+    }
+
+    ul.bullets {
+      padding-left: 16px;
+      margin-top: 1.5px;
+    }
+
+    ul.bullets li {
+      font-size: 0.76rem;
+      color: var(--ink-secondary);
+      margin-bottom: 1.5px;
+    }
+
+    ul.bullets li:last-child {
+      margin-bottom: 0;
+    }
+
+    code {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.71rem;
+      background: var(--tag-bg);
+      padding: 0 3px;
+      border-radius: 3px;
+      color: var(--ink);
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2px;
+      font-size: 0.765rem;
+      color: var(--ink-secondary);
+    }
+
+    .skills-grid strong {
+      color: var(--ink);
+    }
+
+    .cert-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.73rem;
+    }
+
+    .cert-link:hover {
+      text-decoration: underline;
+    }
+
+    @page {
+      size: A4;
+      margin: 7.5mm 10.5mm;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      .page {
+        max-width: 100%;
+        padding: 0;
+        margin: 0;
+        border-radius: 0;
+        box-shadow: none;
+      }
+
+      a {
+        color: var(--accent) !important;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        padding: 22px 18px;
+      }
+
+      .entry-head {
+        flex-wrap: wrap;
+      }
+
+      .entry-meta {
+        white-space: normal;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar no-print">
+    <div class="toolbar-left">
+      <span>Tanmaya Verma · Prompt Engineer Resume</span>
+    </div>
+    <div class="toolbar-actions">
+      <a href="index.html" class="tb-btn">← Back to Portfolio</a>
+      <a href="Tanmaya_Verma_Resume.pdf" download="Tanmaya_Verma_Resume.pdf" class="tb-btn tb-btn-primary">Download PDF</a>
+      <button type="button" class="tb-btn" onclick="window.print()">Print / Save PDF</button>
+    </div>
+  </div>
+
+  <main class="page">
+    <header class="resume-header">
+      <div class="name-row">
+        <h1>Tanmaya Verma</h1>
+        <span class="role-badge">Prompt Engineer · 1st Year CSE &amp; Aspiring AI/ML Engineer</span>
+      </div>
+      <div class="contact-bar">
+        <span>Pune, India</span>
+        <span>·</span>
+        <a href="tel:7657857071">7657857071</a>
+        <span>·</span>
+        <a href="mailto:e26b07f0886@adypu.edu.in">e26b07f0886@adypu.edu.in</a>
+        <span>·</span>
+        <a href="https://github.com/TanmayaVerma08" target="_blank" rel="noopener noreferrer">GitHub: @TanmayaVerma08</a>
+        <span>·</span>
+        <a href="https://www.linkedin.com/in/tanmaya-verma-55a87842a" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span>·</span>
+        <a href="https://tanmaya-verma-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">tanmaya-verma-portfolio.vercel.app</a>
+      </div>
+    </header>
+
+    <p class="summary">
+      Prompt Engineer and first-year B.Tech CSE student focused on LLM prompt design, parameter evaluation, Python tooling, and systems programming in C. Built interactive LLM and prompt-analysis tools (<code>LLM Playground</code>, <code>Perplexity Explorer</code>), rebuilt Git internals in Python (<code>minigit</code>), and authored 10 verified open-source PRs in <code>S-AI-Projects/c</code>.
+    </p>
+
+    <section class="section">
+      <h2 class="section-title">Education</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Newton School of Technology, Ajeenkya DY Patil University (ADYPU)</div>
+          <div class="entry-meta">2026 – May 2030 (Expected)</div>
+        </div>
+        <div class="entry-sub">B.Tech in Computer Science &amp; Engineering · Pune, India</div>
+        <ul class="bullets">
+          <li>Core coursework &amp; focus: Prompt Engineering &amp; LLM tooling, Python internals, C programming, Data Structures &amp; Algorithms, and AI/ML foundations.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div><strong>Prompt Engineering &amp; LLMs:</strong> Zero-Shot &amp; Few-Shot Prompting, Temperature / Max-Token / Stop-Sequence Tuning, Reasoning &amp; Web-Search Evaluation, Token Usage &amp; Latency Analysis, Perplexity Concepts, Groq API</div>
+        <div><strong>Programming Languages:</strong> Python, C, JavaScript (ES6+), HTML5, CSS3</div>
+        <div><strong>Systems, Web &amp; Tooling:</strong> Git &amp; GitHub (SHA-1 / zlib internals), Three.js (WebGL), Zsh / CLI, Mutant Testing, Isolated Test Runners, Vercel</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Projects</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">
+            LLM Playground — Prompt &amp; Inference Lab
+            <a href="https://github.com/TanmayaVerma08" target="_blank" rel="noopener noreferrer">[@TanmayaVerma08]</a>
+          </div>
+          <div class="entry-meta">HTML5 · CSS3 · JavaScript · Groq API · Vercel</div>
+        </div>
+        <ul class="bullets">
+          <li>Built a live browser-based LLM playground supporting Groq models (<code>llama-3.3-70b-versatile</code>, <code>llama-3.1-8b-instant</code>, GPT-OSS reasoning/web-search) with controls for temperature, max tokens, and stop sequences.</li>
+          <li>Implemented real-time prompt structure detection (zero-shot vs. few-shot classification), latency telemetry (TTFT, tokens/sec), token-quota tracking, and instant <code>curl</code> code export.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">
+            Perplexity Explorer
+            <a href="https://github.com/TanmayaVerma08/perplexity-explorer" target="_blank" rel="noopener noreferrer">[TanmayaVerma08/perplexity-explorer]</a>
+          </div>
+          <div class="entry-meta">HTML5 · CSS3 · JavaScript</div>
+        </div>
+        <ul class="bullets">
+          <li>Built a client-side interactive web application illustrating how language model perplexity varies across token probability distributions using semantic HTML5, responsive CSS3, and vanilla JavaScript.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">
+            minigit — Git Rebuilt from Scratch
+            <a href="https://github.com/TanmayaVerma08/minigit-Tanmaya" target="_blank" rel="noopener noreferrer">[TanmayaVerma08/minigit-Tanmaya]</a>
+          </div>
+          <div class="entry-meta">Python 3 · SHA-1 · zlib · CLI</div>
+        </div>
+        <ul class="bullets">
+          <li>Engineered a zero-dependency Python CLI implementing Git-compatible <code>zlib</code>-compressed <code>SHA-1</code> objects (blobs, trees, commits), a staging index, and branch refs readable by native Git (<code>init</code>, <code>add</code>, <code>commit</code>).</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">
+            Interactive 3D Developer Portfolio
+            <a href="https://github.com/TanmayaVerma08/portfolio" target="_blank" rel="noopener noreferrer">[TanmayaVerma08/portfolio]</a>
+          </div>
+          <div class="entry-meta">JavaScript · Three.js · WebGL · Vercel</div>
+        </div>
+        <ul class="bullets">
+          <li>Architected a data-driven SPA featuring a Three.js WebGL particle field, interactive 3D core, and an embedded zsh-style terminal, deployed at <a class="cert-link" href="https://tanmaya-verma-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">tanmaya-verma-portfolio.vercel.app</a>.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Open-Source Contributions</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">
+            S-AI-Projects/c — 10 Verified Pull Requests (#93–#102)
+            <a href="https://github.com/S-AI-Projects/c/pulls?q=is%3Apr+author%3ATanmayaVerma08" target="_blank" rel="noopener noreferrer">[View PRs by @TanmayaVerma08]</a>
+          </div>
+          <div class="entry-meta">C · Python · Nov 2026</div>
+        </div>
+        <ul class="bullets">
+          <li>Refactored C reference code (<code>say/.meta/example.c</code>), documented <code>O(1)</code> branchless cyclic rotation bounds (<code>robot-simulator</code>), and authored C implementation guides (<code>spiral-matrix</code>, <code>raindrops</code>, <code>hello-world</code>).</li>
+          <li>Built isolated scratch test runners (<code>r48-t019.py</code>), configlet sync verification scripts (<code>r48-t012.py</code>, <code>r48-t018.py</code>), and mutant checks confirming test sensitivity in <code>rna-transcription</code>.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Achievements &amp; Certifications</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">
+            Hacktoberfest 26 — Certificate of Achievement (Participant)
+            <a href="https://drive.google.com/file/d/1jfJphZkGI2fESNix2P7YTfBo2YRyVlSt/view?usp=sharing" target="_blank" rel="noopener noreferrer">[Certificate]</a>
+          </div>
+          <div class="entry-meta">Oct 24–25, 2026</div>
+        </div>
+        <div class="entry-sub">MLH (Major League Hacking) + DEV &amp; Newton School of Technology, ADYPU (NST SDC)</div>
+        <ul class="bullets">
+          <li>Awarded Certificate of Achievement for participating in Hacktoberfest 26 at NST ADYPU; also contributed verified open-source PR #2 to <code>anshumanholkar/Hacktober-fest1</code> (<a class="cert-link" href="https://github.com/anshumanholkar/Hacktober-fest1/pull/2" target="_blank" rel="noopener noreferrer">PR #2</a>).</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">
+            VESTRA: The Last Market — Certificate of Participation
+            <a href="https://drive.google.com/file/d/1ef3RER2HvvN2GrhO37I7DtcLrMImn31o/view?usp=drive_link" target="_blank" rel="noopener noreferrer">[Certificate]</a>
+          </div>
+          <div class="entry-meta">ID: VST-2080-5A016_m1 · 2026</div>
+        </div>
+        <div class="entry-sub">Shark Sphere — The Entrepreneurship Cell, Newton School of Technology, Pune</div>
+        <ul class="bullets">
+          <li>Represented Team <code>TRADE_WIZARDS</code> in a live financial trading simulation, recognized for sharp decision-making, strategic market analysis, and teamwork.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">S&amp;AI Open-Source Engineering Track (Tasks R48-T011 – R48-T020)</div>
+          <div class="entry-meta">Nov 2026</div>
+        </div>
+        <ul class="bullets">
+          <li>Completed all 10 assigned C systems and Python test-verification tasks in <code>S-AI-Projects/c</code> with documented technical rationales and reproducible checks.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
